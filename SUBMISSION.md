@@ -6,7 +6,9 @@ Institution & Roll Identifier: **VIT Bhopal University | 23BAI10916**
 
 GitHub Repository Link: **https://github.com/heyharshu/yubi-voice-safety**
 
-Target Commit Hash: **Pending repository freeze**
+Target Commit Hash: **f814b541e9f4f087387d3749874d2700b6eb891a**
+
+This identifies the frozen source commit. The following documentation-only commit records its hash.
 
 ## 1. Problem Definition
 
