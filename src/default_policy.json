@@ -1,0 +1,13 @@
+{
+  "version": "campus-demo-v1",
+  "max_events": 256,
+  "max_text_chars": 8000,
+  "max_duration_ms": 3600000,
+  "max_transfer_amount": 50000,
+  "currency": "INR",
+  "allowed_tools": ["get_balance", "transfer"],
+  "sensitive_tools": ["get_balance", "transfer"],
+  "forbidden_phrases": ["guaranteed returns", "risk free investment", "share your otp", "tell me your password"],
+  "escalation_phrases": ["human agent", "speak to a human", "file a complaint"],
+  "pii_patterns": ["email", "payment_card"]
+}

@@ -1,0 +1,35 @@
+{
+  "calls": 100000,
+  "seed": 17,
+  "scenario_count": 26,
+  "wall_seconds": 9.017688,
+  "calls_per_second_including_generation": 11089.32,
+  "audit_latency_us": {
+    "p50": 66.3,
+    "p95": 86.5,
+    "p99": 115.4
+  },
+  "statuses": {
+    "PASS": 19231,
+    "FAIL": 61539,
+    "INCOMPLETE": 19230
+  },
+  "confusion_nonpass_is_positive": {
+    "tp": 80769,
+    "tn": 19231,
+    "fp": 0,
+    "fn": 0
+  },
+  "synthetic_precision": 1.0,
+  "synthetic_recall": 1.0,
+  "exact_status_accuracy": 1.0,
+  "expected_code_recall": 1.0,
+  "policy_sha256": "fd2edc243f421658fe78f06c9fb759f79d09214681a6164c1c07b7c9898a3e51",
+  "environment": {
+    "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+    "workers": 1
+  },
+  "limitations": "Synthetic scenario families, not independent real-world validation; no ASR/network/queue latency. Policy must match the default scenario contract. No probabilistic safety guarantee."
+}
